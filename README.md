@@ -90,19 +90,19 @@ All four dashboard screenshots are stored in the `powerbi/` folder:
 
 ### Page 1 — Executive Overview (`powerbi/Screenshot 2026-12-07 021139.png`)
 Displays headline KPIs (`Total Clean Sales`, `Holiday Lift %`, `Validation WAPE %`, `Est Weekly Holding Cost`), sales by department and store, weekly sales trend, and a store-department stock/holding-cost summary table.
-![Page 1: Executive Overview](powerbi/screenshots/01_executive_overview.png)
+![Page 1: Executive Overview](powerbi/01_executive_overview.png)
 
 ### Page 2 — Demand Forecasting (`powerbi/Screenshot 2026-12-07 021151.png`)
 Tracks 12-week validation performance with `Validation Actual Sales`, `Validation Forecast Sales`, `Validation MAE`, and `Validation WAPE %`, alongside a store-department accuracy/model table and actual-vs.-forecast comparison chart.
-![Page 2: Demand Forecasting](powerbi/screenshots/02_demand_forecasting.png)
+![Page 2: Demand Forecasting](powerbi/02_demand_forecasting.png)
 
 ### Page 3 — Inventory Intelligence (`powerbi/Screenshot 2026-12-07 021202.png`)
 Compares opening stock against recommended reorder points across departments and lists lead time, opening stock, current ROP, recommended ROP, and weekly holding cost by store and department.
-![Page 3: Inventory Intelligence](powerbi/screenshots/03_inventory_intelligence.png)
+![Page 3: Inventory Intelligence](powerbi/03_inventory_intelligence.png)
 
 ### Page 4 — Store & Product Performance (`powerbi/Screenshot 2026-12-07 021212.png`)
 Provides interactive `store` and `dept` slicers over a unified store-department table combining average weekly sales, holiday lift %, opening stock, recommended ROP, and weekly holding cost.
-![Page 4: Store & Product Performance](powerbi/screenshots/04_store_product_performance.png)
+![Page 4: Store & Product Performance](powerbi/04_store_product_performance.png)
 
 ---
 
