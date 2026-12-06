@@ -1,0 +1,41 @@
+Store,Dept,Model,MAE,WAPE_pct
+1,1,Moving Average (4W),3638.94,18.29
+1,1,Seasonal Naive,1456.28,7.32
+1,1,Exp Smoothing,3702.93,18.61
+1,1,Ridge Regression,1145.12,5.75
+1,2,Moving Average (4W),2339.97,5.14
+1,2,Seasonal Naive,1311.9,2.88
+1,2,Exp Smoothing,2152.65,4.73
+1,2,Ridge Regression,1537.26,3.38
+1,3,Moving Average (4W),12857.95,60.8
+1,3,Seasonal Naive,5873.94,27.77
+1,3,Exp Smoothing,15390.24,72.77
+1,3,Ridge Regression,7563.52,35.76
+1,4,Moving Average (4W),2209.3,5.98
+1,4,Seasonal Naive,1751.62,4.74
+1,4,Exp Smoothing,2286.68,6.19
+1,4,Ridge Regression,1417.49,3.84
+1,5,Moving Average (4W),4642.53,21.99
+1,5,Seasonal Naive,3918.06,18.56
+1,5,Exp Smoothing,4339.43,20.55
+1,5,Ridge Regression,4299.21,20.36
+2,1,Moving Average (4W),5551.56,19.38
+2,1,Seasonal Naive,2552.28,8.91
+2,1,Exp Smoothing,6116.95,21.35
+2,1,Ridge Regression,2594.81,9.06
+2,2,Moving Average (4W),2960.46,4.5
+2,2,Seasonal Naive,3149.3,4.79
+2,2,Exp Smoothing,2826.35,4.3
+2,2,Ridge Regression,2308.82,3.51
+2,3,Moving Average (4W),19273.16,71.0
+2,3,Seasonal Naive,6417.94,23.64
+2,3,Exp Smoothing,21378.27,78.76
+2,3,Ridge Regression,6171.68,22.74
+2,4,Moving Average (4W),1854.41,4.09
+2,4,Seasonal Naive,2033.52,4.48
+2,4,Exp Smoothing,1909.78,4.21
+2,4,Ridge Regression,2031.55,4.48
+2,5,Moving Average (4W),7270.71,28.18
+2,5,Seasonal Naive,3788.67,14.69
+2,5,Exp Smoothing,7449.14,28.87
+2,5,Ridge Regression,5693.46,22.07
